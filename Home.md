@@ -25,7 +25,6 @@ printf("uniqid(): %s\r\n", uniqid());
  * produce a value like: 4b340550242239.64159797
  */
 printf("uniqid('', true): %s\r\n", uniqid('', true));
-?>
 ```
 
 ## 雪花算法
